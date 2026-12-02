@@ -1,0 +1,5 @@
+Order ID,Sale Date,Item,Sale Price,Selling Fee,Shipping Cost,Tax,Payout ID,Payout Date,Payout Amount
+FB-4001,2026-11-05,Wooden Coffee Table,65.00,6.50,5.00,5.20,FB-PAY-4001,2026-11-08,53.50
+FB-4002,2026-11-08,Mountain Bike,110.00,11.00,7.00,8.80,FB-PAY-4002,2026-11-11,92.00
+FB-4003,2026-11-12,Bookshelf 3 Tier,40.00,4.00,4.00,3.20,FB-PAY-4003,2026-11-15,32.00
+FB-4004,2026-11-18,Office Chair Ergonomic,85.00,8.50,6.00,6.80,FB-PAY-4004,2026-11-21,70.50

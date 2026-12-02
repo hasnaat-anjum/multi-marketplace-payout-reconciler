@@ -1,0 +1,2 @@
+# Standard library only — no third-party dependencies.
+# Nothing to install. Python 3.10+ is all you need.
